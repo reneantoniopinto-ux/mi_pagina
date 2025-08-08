@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+  <meta charset="UTF-8" />
+<head>  
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="css/bootstrap.css">
+
+    <title>Mi pagina</title>
+   
+        
+<style>
+  /*personaliza y configura la vista de la pagina*/
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #cddceb;
+  margin: 20px;
+  padding: 20px;  
+  background-image: url('Imagenes/img1.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+
+}
+
+/*texto sobre el carusel*/
+.texto-slide {
+  position: absolute;
+  bottom: 20px;
+  left: 500px;
+  color: white;
+  background-color: rgba(0,0,0,0.6);
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 1.2em;
+}
+
+.caja{
+  width: 800px;
+  padding: 20px;
+  border: 2px solid #4CAF50;
+  margin: 30px auto;
+  position: relative;
+  top: 10px;
+  left: 10px;
+}
+
+.carrusel {
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.slider {
+  display: flex;
+  width: 100%;
+  animation: deslizar 9s infinite;
+}
+
+.slide {
+  width: 100%;
+  flex-shrink: 0;
+  position: relative;
+
+}
+
+.slide img {
+  width: 100%;
+  display: block;
+}
+
+/* Animación automática */
+@keyframes deslizar {
+  0%   { transform: translateX(0%); }
+  25%  { transform: translateX(-100%); }
+  50%  { transform: translateX(-200%); }
+  75%  { transform: translateX(-100%); }
+  100% { transform: translateX(0%); }
+}
+
+/*efecto del boton neon*/
+  .neon-button{
+      font-family: Arial, sans-serif;
+      color: #fff;
+      padding: 15px 30px;
+      font-size: 18px;
+      background-color: transparent;
+      border: 2px solid #0ff;
+      border-radius: 10px;
+      cursor: pointer;
+      text-shadow: 0 0 5px #0ff;
+      box-shadow: 
+        0 0 5px #0ff,
+        0 0 10px #0ff,
+        0 0 20px #0ff,
+        0 0 40px #0ff;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .neon-button:hover {
+      transform: scale(1.1);
+      box-shadow: 
+        0 0 10px #0ff,
+        0 0 20px #0ff,
+        0 0 30px #0ff,
+        0 0 50px #0ff;
+    }
+
+</style>
+</head>
+
+<body>
+    <h1>Bienvenido a Mi Página Web</h1>
+    <div>
+      <button class="neon-button" style="display: flex; justify-content: right>¡Haz clic!</button>
+    </div>
+    
+
+   
+    <button type="button" class="btn btn-success">Practica 1</button>
+    <button type="button" class="btn btn-infoary">Practica 2</button>
+    <button type="button" class="btn btn-primary">Practica 3</button>
+    <a class="btn btn-default" href="#" role="button">Practica 4</a>
+    <a class="btn btn-default" href="#" role="button">Practica 5</a>
+
+    <p>Esta es una página de ejemplo que muestra un carrusel de imágenes.</p>
+    
+    <div class="carrusel">
+    <div class="slider">
+    <div class="slide"><img src="Imagenes/img1.jpg" alt="Imagen 1"></div>
+    <div class="slide"><img src="Imagenes/img2.jpg" alt="Imagen 2"></div>
+    <div class="slide"><img src="Imagenes/img3.jpg" alt="Imagen 3"></div>
+    <div class="slide"><img src="Imagenes/img4.jpg" alt="Imagen 3"></div>
+  </div>
+  <div class="texto-slide">Explora la estructura básica de HTML</div>
+</div>
+
+<h2>Aprendiendo HTML y CSS</h2>
+
+<div class="caja">
+  <p>El mundo del desarrollo web se basa en dos pilares fundamentales: HTML (HyperText Markup Language) y CSS (Cascading Style Sheets). Estas tecnologías son la base para construir páginas web, desde simples hasta las más complejas. Si estás comenzando tu camino en la programación, comprender cómo funcionan HTML y CSS es esencial, ya que son las herramientas que dan estructura, estilo y vida a los sitios web.</p>
+  </div>
+<div class="caja">
+  <p>Imagina que estás construyendo una casa. HTML sería la estructura básica: las paredes, el techo, las ventanas y las puertas; define cómo está organizada y qué elementos tiene la casa. Por otro lado, CSS sería la decoración y el estilo: el color de las paredes, los muebles que eliges, las cortinas de las ventanas y los cuadros en las paredes. Sin HTML, no tendrías una base sólida para construir, y sin CSS, la casa sería funcional pero aburrida y sin personalidad. Juntos, HTML y CSS trabajan como el arquitecto y el diseñador de interiores de un sitio web, creando espacios útiles y visualmente atractivos.</p>
+  </div>
+
+
+</body>
+</html>
